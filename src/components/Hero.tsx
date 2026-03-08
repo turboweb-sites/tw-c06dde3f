@@ -20,12 +20,12 @@ export default function Hero() {
             <span className="text-brand-400 uppercase tracking-[0.3em] text-sm font-medium">Premium Auto Care</span>
           </div>
           
-          <h1 className="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-display font-bold text-white leading-[0.95] mb-6">
+          <h1 className="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-display font-bold text-red-600 leading-[0.95] mb-6">
             Your Car
             <br />
             Deserves
             <br />
-            <span className="text-gold-gradient">Perfection</span>
+            <span className="text-red-600">Perfection</span>
           </h1>
 
           <p className="text-lg sm:text-xl text-dark-300 max-w-xl mb-10 leading-relaxed font-light">

@@ -11,7 +11,7 @@ const navLinks = [
   { label: 'Contact', href: '/#contact', type: 'anchor' },
 ]
 
-const LOGO_URL = 'https://pub-166557a34b174b9a90d5376150b1d05a.r2.dev/assets/c06dde3f-b841-4ea6-b99b-7e3d31d9945d/3c832774-8c95-4505-9629-eee4adb7b9e4/Gemini_Generated_Image_7v1je47v1je47v1j_removebg_preview_1772506388451_td1jh4.webp'
+const LOGO_URL = 'https://pub-166557a34b174b9a90d5376150b1d05a.r2.dev/uploads/1c392483-0d3b-4b26-bb59-e1d1078685e4/ef46756f-image-1.jpg'
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false)
@@ -75,13 +75,9 @@ export default function Header() {
         <button onClick={handleLogoClick} className="flex items-center gap-3 group">
           <img
             src={LOGO_URL}
-            alt="KG Mobile Polishing"
-            className="h-14 w-14 object-contain rounded-full"
+            alt="Rainier Detailing"
+            className="h-14 w-auto object-contain"
           />
-          <div className="hidden sm:block">
-            <span className="text-lg font-display font-bold text-white tracking-wide leading-tight block">KG Mobile</span>
-            <span className="text-sm font-display font-light text-brand-400 leading-tight block">Polishing & Coatings</span>
-          </div>
         </button>
 
         <nav className="hidden lg:flex items-center gap-8">
